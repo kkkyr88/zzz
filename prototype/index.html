@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>쿨쿨 오피스</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home" aria-label="쿨쿨 오피스 홈">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#16215c"/><path d="M20 8a9 9 0 1 0 5 15 7 7 0 0 1-5-15z" fill="#ffd9cc"/><circle cx="24" cy="9" r="1.6" fill="#ff7a59"/></svg>
+    <span>쿨쿨 오피스</span>
+  </a>
+  <div class="who">
+    <label for="role">지금 사용하는 사람</label>
+    <select id="role"></select>
+  </div>
+  <button class="help" id="helpBtn" type="button">도와줘</button>
+</header>
+<div class="proto">프로토타입입니다. 실제 AI 대신 지식창고 문장과 예시 규칙으로 동작하고, 이름과 수치는 모두 예시입니다.</div>
+<main id="view" tabindex="-1"></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal" id="modal" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <h2 id="mTitle">도움말</h2>
+    <div id="mBody"></div>
+    <button class="btn" id="mClose" type="button">닫기</button>
+  </div>
+</div>
+<script src="data.js"></script>
+<script src="recipes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
